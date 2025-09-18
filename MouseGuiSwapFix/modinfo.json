@@ -1,0 +1,14 @@
+{
+    "type": "code",
+    "modid": "mouseguiswapfix",
+    "name": "Mouse GUI Swap Fix",
+    "authors": [
+        "Nexrem"
+    ],
+    "description": "Swaps the two mouse buttons within GUIs but nowhere else to provide a Minecraft-like mouse rebind",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": ""
+    },
+    "side": "Client"
+}
